@@ -67,7 +67,7 @@ jobs:
 # vmmeter end
 
     - name: checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     - name: Show host info
       run: |
@@ -195,7 +195,7 @@ jobs:
     steps:
 
     - name: checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     - name: install deps
       run: |
